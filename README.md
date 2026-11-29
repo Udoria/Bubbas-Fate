@@ -14,7 +14,7 @@ The album marks Abravañt's return after nearly twelve years of inactivity, as w
 
 The composition was created using a generative music system programmed in Pure Data. Rather than relying on a fixed arrangement, the system generates musical material through programmed processes, allowing the composition to evolve over time.
 
-The project is available in two forms: as a **mastered digital album on [Bandcamp](BANDCAMP_ALBUM_URL)**, capturing one realization of the generative composition, and as an **open-source Pure Data system here on GitHub**, allowing others to explore, modify, and generate their own realizations of the work.
+The project is available in two forms: as a **mastered digital album on [Bandcamp](https://udoria.bandcamp.com/album/bubba-s-fate)**, capturing one realization of the generative composition, and as an **open-source Pure Data system here on GitHub**, allowing others to explore, modify, and generate their own realizations of the work.
 
 The source code is made publicly available to encourage further experimentation, modification, and exploration of generative music.
 
