@@ -1,21 +1,76 @@
+# Bubba's Fate
+
+### Generative Music System — Abravañt
+
+*Bubba's Fate* is a generative music system developed in Pure Data by Behrang Hakami and released as a recording under the artist name **Abravañt** on **Udoria**.
+
+The album marks Abravañt's return after nearly twelve years of inactivity, as well as the debut release of Udoria.
+
+## About the Project
+
+*Bubba's Fate* explores the gradual descent into chaos brought about by the suppression of one's natural instincts.
+
+The composition was created using a generative music system programmed in Pure Data. Rather than relying on a fixed arrangement, the system generates musical material through programmed processes, allowing the composition to evolve over time.
+
+The album is a recording of one realization of this system.
+
+The source code is made publicly available to encourage further experimentation, modification, and exploration of generative music.
+
 ## Requirements
 
-This generative music system was developed using Pure Data (plugdata).
-
 **Recommended software:**
-- [plugdata](https://plugdata.org/) version 0.9.3 or later.
+- plugdata version 0.9.3 or later
 
 **Required libraries:**
 - ELSE
 - Cyclone
 
-Both libraries are included with plugdata, making it the easiest way to run the system without installing additional dependencies.
+Both ELSE and Cyclone are included with plugdata, making it the recommended environment for running the system without additional library installations.
 
-## Getting Started
+The patch can also be opened in standard Pure Data, provided the required external libraries are installed and configured correctly.
 
-1. Download the project files from this repository.
-2. Install plugdata (version 0.9.3 or later).
-3. Open the Bubba's Fate.pd patch in plugdata.
-4. Enable DSP (audio processing) to run the generative system.
+## Installation & Usage
 
-The patch can also be opened in standard Pure Data, provided the required ELSE and Cyclone libraries are installed and configured correctly.
+1. Download the repository using **Code → Download ZIP** or clone it using Git.
+2. Extract the downloaded files.
+3. Install plugdata (version 0.9.3 or later).
+4. Open the Bubba's Fate patch in plugdata.
+5. Enable DSP (audio processing).
+6. Just Enjoy! The system will start playing itself from here on :)
+
+The system can be explored, modified, and recorded to produce different realizations of the composition.
+
+## Credits & Acknowledgements
+
+**Generative system and composition:**
+Behrang Hakami (Abravañt)
+
+**Reverb implementation:**
+Bryan Lake (Sound Author) — *Nouveau Plate Reverb*
+
+**Original reverb algorithm:**
+Jon Dattorro — *Effect Design, Part 1: Reverberator and Other Filters* (1997), Journal of the Audio Engineering Society, Vol. 45, No. 9, pp. 660–684.
+
+The reverb implementation used in this project was developed by Bryan Lake and is based on Jon Dattorro's plate reverberation algorithm.
+
+Special thanks to Bryan Lake for granting permission to use his implementation in this project.
+
+## License
+
+The original generative system code by Behrang Hakami is released under the **MIT License**.
+
+You are free to use, modify, and redistribute the original code, including for commercial purposes, provided that the applicable copyright and licence notices are retained.
+
+Bryan Lake's *Nouveau Plate Reverb* implementation is included with permission and is acknowledged separately. Its inclusion does not automatically place Bryan's original work under the MIT License.
+
+See the `LICENSE` file for the full licensing terms covering the original code.
+
+**Please note:** The MIT licence applies to the source code, not to the officially released album recordings or artwork.
+
+## About Udoria
+
+Udoria is an independent record label focusing on experimental music, sound art, ambient, noise, and drone.
+
+Through our GitHub repositories, we share the generative music systems behind our releases as open-source projects.
+
+*Exploring the unknown within.*
