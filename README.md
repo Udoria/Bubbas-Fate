@@ -75,4 +75,3 @@ Udoria is an independent record label focusing on experimental music, sound art,
 
 Through our GitHub repositories, we share the generative music systems behind our releases as open-source projects.
 
-*Exploring the unknown within.*
