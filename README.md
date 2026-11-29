@@ -1,6 +1,6 @@
 # Bubba's Fate
 
-![Abravañt - Bubba's Fate](cover.png)
+![Abravañt - Bubba's Fate](Cover.png)
 
 ### Generative Music System — Abravañt
 
