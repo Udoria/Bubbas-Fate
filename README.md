@@ -37,8 +37,9 @@ The patch can also be opened in standard Pure Data, provided the required extern
 2. Extract the downloaded files.
 3. Install plugdata (version 0.9.3 or later).
 4. Open the Bubba's Fate patch in plugdata.
-5. Enable DSP (audio processing).
-6. Just Enjoy! The system will start playing itself from here on :)
+5. Enable DSP if nessesary (most likely not).
+6. Wait a few moments and the system will start playing itself.
+7. Press the button on the right side to open the patch an see how the system is built.
 
 The system can be explored, modified, and recorded to produce different realizations of the composition.
 
