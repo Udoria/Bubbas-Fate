@@ -1,5 +1,9 @@
 # Bubba's Fate
 
+![Abravañt - Bubba's Fate](cover.png)
+
+### Generative Music System — Abravañt
+
 ### Generative Music System — Abravañt
 
 *Bubba's Fate* is a generative music system developed in Pure Data by Behrang Hakami and released as a recording under the artist name **Abravañt** on **Udoria**.
