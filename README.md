@@ -4,7 +4,7 @@
 
 ### Generative Music System — Abravañt
 
-*Bubba's Fate* is a generative music system developed in Pure Data by Behrang Hakami and released under the artist name **Abravañt** on **Udoria**.
+*Bubba's Fate* is a generative system developed in Pure Data by Behrang Hakami and released under the artist name **Abravañt** on **Udoria**.
 
 The album marks Abravañt's return after nearly twelve years of inactivity, as well as the debut release of Udoria.
 
@@ -12,7 +12,7 @@ The album marks Abravañt's return after nearly twelve years of inactivity, as w
 
 *Bubba's Fate* explores the gradual descent into chaos brought about by the suppression of one's natural instincts.
 
-The composition was created using a generative music system programmed in Pure Data. Rather than relying on a fixed arrangement, the system generates musical material through programmed processes, allowing the composition to evolve over time.
+The composition was created using a generative system programmed in Pure Data. Rather than relying on a fixed arrangement, the system generates material through programmed processes, allowing the composition to evolve over time.
 
 The project is available in two forms: as a **mastered digital album on [Bandcamp](https://udoria.bandcamp.com/album/bubba-s-fate)**, capturing one realization of the generative composition, and as an **open-source Pure Data system here on GitHub**, allowing others to explore, modify, and generate their own realizations of the work.
 
@@ -64,7 +64,7 @@ The original generative system code by Behrang Hakami is released under the **MI
 
 You are free to use, modify, and redistribute the original code, including for commercial purposes, provided that the applicable copyright and licence notices are retained.
 
-Bryan Lake's *Nouveau Plate Reverb* implementation is included with permission and is acknowledged separately. Its inclusion does not automatically place Bryan's original work under the MIT License.
+Bryan Lake's *Nouveau Plate Reverb* implementation is included with permission and is acknowledged separately.
 
 See the `LICENSE` file for the full licensing terms covering the original code.
 
